@@ -43,3 +43,7 @@ The structure of the app, the handler wiring, the retry and pause policy and
 the certificate pinning follow integrations of the same author, under the
 Apache License 2.0 of this repository. The test certificates of
 `test/fixtures/tls/` come from gladys-synology-surveillance.
+
+## Trademarks
+
+Portainer and its logo are trademarks of Portainer.io. This integration is unofficial and is not affiliated with, endorsed or sponsored by Portainer.io.

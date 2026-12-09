@@ -86,6 +86,7 @@ up to date at the end of every milestone.
 
 ## Decisions
 
+- Logo/trademark (2026-12-08): official logo (https://www.portainer.io/assets/portainer-logo.svg, the logo declared in the schema.org data of https://www.portainer.io and drawn in its header); no press kit or brand rules found (/brand, /press, /media-kit are 404); owner Portainer.io read in the footer (© 2026 Portainer.io. All rights reserved.).
 - **Duplicate check**: done by the main session before the batch (post #241
   of /t/10385); not repeated by the development agent.
 - **Reuse**: tomaae/homeassistant-portainer (Apache-2.0, commit `029f7a7`) is

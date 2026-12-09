@@ -18,6 +18,8 @@ BE 2.x) on your network:
 
 Unofficial integration, not affiliated with Portainer.io.
 
+Portainer and its logo are trademarks of Portainer.io. This integration is unofficial and is not affiliated with, endorsed or sponsored by Portainer.io.
+
 ## Before you start: a dedicated user and its token
 
 1. In Portainer, **Administration → User-related → Users**, create a user

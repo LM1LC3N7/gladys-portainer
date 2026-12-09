@@ -10,6 +10,8 @@ against a real Portainer yet.**
 
 User documentation: [docs/en.md](docs/en.md) · [docs/fr.md](docs/fr.md).
 
+Portainer and its logo are trademarks of Portainer.io. This integration is unofficial and is not affiliated with, endorsed or sponsored by Portainer.io.
+
 ## How it works
 
 ```

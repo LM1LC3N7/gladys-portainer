@@ -18,6 +18,8 @@ sur votre réseau :
 
 Intégration non officielle, sans lien avec Portainer.io.
 
+Portainer et son logo sont des marques de Portainer.io. Cette intégration est non officielle, sans lien avec Portainer.io ni approuvée par Portainer.io.
+
 ## Avant de commencer : un utilisateur dédié et son jeton
 
 1. Dans Portainer, **Administration → User-related → Users**, créez un
